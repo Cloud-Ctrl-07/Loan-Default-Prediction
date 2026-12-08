@@ -1,4 +1,4 @@
-# Credit Risk Modelling
+# Loan Default Prediction
 
 ## About This Project
 A machine learning pipeline to predict loan defaults (`loan_status`: `0` = Non-Default, `1` = Default) from borrower demographics, credit history, and loan characteristics.
